@@ -1154,34 +1154,64 @@ img {
   }
 
   .diagram-board {
-      min-height: 400px;
-    }
+    display: grid;
+    gap: 10px;
+    min-height: 0;
+    padding: 14px;
+  }
 
-  .diagram-core {
-      top: 46%;
-      width: 156px;
-      height: 156px;
-    }
+  .diagram-board::before {
+    inset: 12px;
+    border-radius: 24px;
+  }
 
-  .node-one,
-  .node-two,
-  .node-three {
-    left: 14px;
-    right: 14px;
+  .diagram-core,
+  .diagram-node {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: 100%;
     transform: none;
   }
 
   .node-one {
-    top: 14px;
+    order: 1;
+  }
+
+  .diagram-core {
+    order: 2;
+    width: 100%;
+    height: auto;
+    min-height: 146px;
+    padding: 18px 16px;
+    border-radius: 28px;
   }
 
   .node-two {
-    top: auto;
-    bottom: 96px;
+    order: 3;
   }
 
   .node-three {
-    bottom: 14px;
+    order: 4;
+  }
+
+  .diagram-node {
+    padding: 12px 14px;
+    border-radius: 18px;
+  }
+
+  .diagram-node strong {
+    font-size: 0.92rem;
+  }
+
+  .diagram-node span {
+    max-width: none;
+  }
+
+  .mobile-bar {
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
   }
 
   .insurance-strip span,
