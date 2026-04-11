@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./dental.css";
 import {
   clinicHighlights,
   clinicPhotos,
